@@ -1,0 +1,6 @@
+@WebAeroMexicoPrueba_HostAddress = http://localhost:5253
+
+GET {{WebAeroMexicoPrueba_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
